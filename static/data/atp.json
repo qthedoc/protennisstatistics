@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T06:10:13.801Z",
+  "updated_at": "2026-11-30T06:15:38.464Z",
   "source": "rapidapi-tennis-api-atp-wta-itf",
   "players": [
     {
@@ -5411,119 +5411,6 @@
     },
     {
       "rank": 32,
-      "name": "Arthur Fery",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "current_points": 1507,
-      "points_distribution": [
-        {
-          "event_name": "Australian Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-01-19",
-          "event_date_end": "2026-02-01",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Miami Open",
-          "event_type": "1000",
-          "event_date_start": "2026-03-16",
-          "event_date_end": "2026-03-29",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "HSBC Championships",
-          "event_type": "500",
-          "event_date_start": "2026-06-15",
-          "event_date_end": "2026-06-21",
-          "result": "QF",
-          "points_earned": 100
-        },
-        {
-          "event_name": "Lexus Eastbourne Open",
-          "event_type": "250",
-          "event_date_start": "2026-06-22",
-          "event_date_end": "2026-06-28",
-          "result": "R16",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Wimbledon",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-06-29",
-          "event_date_end": "2026-07-12",
-          "result": "SF",
-          "points_earned": 800
-        },
-        {
-          "event_name": "Cincinnati Open",
-          "event_type": "1000",
-          "event_date_start": "2026-08-10",
-          "event_date_end": "2026-08-23",
-          "result": "R32",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Winston-Salem Open",
-          "event_type": "250",
-          "event_date_start": "2026-08-24",
-          "event_date_end": "2026-08-29",
-          "result": "F",
-          "points_earned": 165
-        },
-        {
-          "event_name": "U.S. Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-08-31",
-          "event_date_end": "2026-09-13",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Japan Open Tennis Championships",
-          "event_type": "500",
-          "event_date_start": "2026-09-28",
-          "event_date_end": "2026-10-06",
-          "result": "R32",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Shanghai Rolex Masters",
-          "event_type": "1000",
-          "event_date_start": "2026-10-05",
-          "event_date_end": "2026-10-18",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "Grand Prix Auvergne-Rhone-Alpes",
-          "event_type": "250",
-          "event_date_start": "2026-10-19",
-          "event_date_end": "2026-10-25",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "Erste Bank Open",
-          "event_type": "500",
-          "event_date_start": "2026-10-26",
-          "event_date_end": "2026-11-01",
-          "result": "QF",
-          "points_earned": 100
-        },
-        {
-          "event_name": "Rolex Paris Masters",
-          "event_type": "1000",
-          "event_date_start": "2026-11-02",
-          "event_date_end": "2026-11-08",
-          "result": "R64",
-          "points_earned": 30
-        }
-      ]
-    },
-    {
-      "rank": 33,
       "name": "Ignacio Buse",
       "country": "Peru",
       "country_code": "PE",
@@ -5716,7 +5603,7 @@
       ]
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Luca Van Assche",
       "country": "France",
       "country_code": "FR",
@@ -5833,6 +5720,119 @@
           "event_date_end": "2026-11-08",
           "result": "SF",
           "points_earned": 400
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "name": "Arthur Fery",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "current_points": 1485,
+      "points_distribution": [
+        {
+          "event_name": "Australian Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-01-19",
+          "event_date_end": "2026-02-01",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Miami Open",
+          "event_type": "1000",
+          "event_date_start": "2026-03-16",
+          "event_date_end": "2026-03-29",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "HSBC Championships",
+          "event_type": "500",
+          "event_date_start": "2026-06-15",
+          "event_date_end": "2026-06-21",
+          "result": "QF",
+          "points_earned": 100
+        },
+        {
+          "event_name": "Lexus Eastbourne Open",
+          "event_type": "250",
+          "event_date_start": "2026-06-22",
+          "event_date_end": "2026-06-28",
+          "result": "R16",
+          "points_earned": 25
+        },
+        {
+          "event_name": "Wimbledon",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-06-29",
+          "event_date_end": "2026-07-12",
+          "result": "SF",
+          "points_earned": 800
+        },
+        {
+          "event_name": "Cincinnati Open",
+          "event_type": "1000",
+          "event_date_start": "2026-08-10",
+          "event_date_end": "2026-08-23",
+          "result": "R32",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Winston-Salem Open",
+          "event_type": "250",
+          "event_date_start": "2026-08-24",
+          "event_date_end": "2026-08-29",
+          "result": "F",
+          "points_earned": 165
+        },
+        {
+          "event_name": "U.S. Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-08-31",
+          "event_date_end": "2026-09-13",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Japan Open Tennis Championships",
+          "event_type": "500",
+          "event_date_start": "2026-09-28",
+          "event_date_end": "2026-10-06",
+          "result": "R32",
+          "points_earned": 25
+        },
+        {
+          "event_name": "Shanghai Rolex Masters",
+          "event_type": "1000",
+          "event_date_start": "2026-10-05",
+          "event_date_end": "2026-10-18",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "Grand Prix Auvergne-Rhone-Alpes",
+          "event_type": "250",
+          "event_date_start": "2026-10-19",
+          "event_date_end": "2026-10-25",
+          "result": "R32",
+          "points_earned": 0
+        },
+        {
+          "event_name": "Erste Bank Open",
+          "event_type": "500",
+          "event_date_start": "2026-10-26",
+          "event_date_end": "2026-11-01",
+          "result": "QF",
+          "points_earned": 100
+        },
+        {
+          "event_name": "Rolex Paris Masters",
+          "event_type": "1000",
+          "event_date_start": "2026-11-02",
+          "event_date_end": "2026-11-08",
+          "result": "R64",
+          "points_earned": 30
         }
       ]
     },
@@ -7237,127 +7237,6 @@
     },
     {
       "rank": 42,
-      "name": "Daniel Merida Aguilar",
-      "country": "Spain",
-      "country_code": "ES",
-      "current_points": 1237,
-      "points_distribution": [
-        {
-          "event_name": "BNP Paribas Open",
-          "event_type": "1000",
-          "event_date_start": "2026-03-02",
-          "event_date_end": "2026-03-15",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "Tiriac Open",
-          "event_type": "250",
-          "event_date_start": "2026-03-30",
-          "event_date_end": "2026-04-05",
-          "result": "F",
-          "points_earned": 165
-        },
-        {
-          "event_name": "Mutua Madrid Open",
-          "event_type": "1000",
-          "event_date_start": "2026-04-20",
-          "event_date_end": "2026-05-03",
-          "result": "R32",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Internazionali BNL d'Italia",
-          "event_type": "1000",
-          "event_date_start": "2026-05-04",
-          "event_date_end": "2026-05-17",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "French Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-05-25",
-          "event_date_end": "2026-06-07",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Wimbledon",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-06-29",
-          "event_date_end": "2026-07-12",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Plava Laguna Croatia Open",
-          "event_type": "250",
-          "event_date_start": "2026-07-13",
-          "event_date_end": "2026-07-18",
-          "result": "W",
-          "points_earned": 250
-        },
-        {
-          "event_name": "Millennium Estoril Open",
-          "event_type": "250",
-          "event_date_start": "2026-07-20",
-          "event_date_end": "2026-07-26",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "National Bank Open",
-          "event_type": "1000",
-          "event_date_start": "2026-08-03",
-          "event_date_end": "2026-08-14",
-          "result": "QF",
-          "points_earned": 200
-        },
-        {
-          "event_name": "Cincinnati Open",
-          "event_type": "1000",
-          "event_date_start": "2026-08-10",
-          "event_date_end": "2026-08-23",
-          "result": "R32",
-          "points_earned": 50
-        },
-        {
-          "event_name": "U.S. Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-08-31",
-          "event_date_end": "2026-09-13",
-          "result": "R32",
-          "points_earned": 100
-        },
-        {
-          "event_name": "Shanghai Rolex Masters",
-          "event_type": "1000",
-          "event_date_start": "2026-10-05",
-          "event_date_end": "2026-10-18",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "Erste Bank Open",
-          "event_type": "500",
-          "event_date_start": "2026-10-26",
-          "event_date_end": "2026-11-01",
-          "result": "R32",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Rolex Paris Masters",
-          "event_type": "1000",
-          "event_date_start": "2026-11-02",
-          "event_date_end": "2026-11-08",
-          "result": "R32",
-          "points_earned": 50
-        }
-      ]
-    },
-    {
-      "rank": 43,
       "name": "Matteo Berrettini",
       "country": "Italy",
       "country_code": "IT",
@@ -7514,6 +7393,127 @@
           "event_date_end": "2026-11-08",
           "result": "R16",
           "points_earned": 100
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "name": "Daniel Merida Aguilar",
+      "country": "Spain",
+      "country_code": "ES",
+      "current_points": 1220,
+      "points_distribution": [
+        {
+          "event_name": "BNP Paribas Open",
+          "event_type": "1000",
+          "event_date_start": "2026-03-02",
+          "event_date_end": "2026-03-15",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "Tiriac Open",
+          "event_type": "250",
+          "event_date_start": "2026-03-30",
+          "event_date_end": "2026-04-05",
+          "result": "F",
+          "points_earned": 165
+        },
+        {
+          "event_name": "Mutua Madrid Open",
+          "event_type": "1000",
+          "event_date_start": "2026-04-20",
+          "event_date_end": "2026-05-03",
+          "result": "R32",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Internazionali BNL d'Italia",
+          "event_type": "1000",
+          "event_date_start": "2026-05-04",
+          "event_date_end": "2026-05-17",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "French Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-05-25",
+          "event_date_end": "2026-06-07",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Wimbledon",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-06-29",
+          "event_date_end": "2026-07-12",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Plava Laguna Croatia Open",
+          "event_type": "250",
+          "event_date_start": "2026-07-13",
+          "event_date_end": "2026-07-18",
+          "result": "W",
+          "points_earned": 250
+        },
+        {
+          "event_name": "Millennium Estoril Open",
+          "event_type": "250",
+          "event_date_start": "2026-07-20",
+          "event_date_end": "2026-07-26",
+          "result": "R32",
+          "points_earned": 0
+        },
+        {
+          "event_name": "National Bank Open",
+          "event_type": "1000",
+          "event_date_start": "2026-08-03",
+          "event_date_end": "2026-08-14",
+          "result": "QF",
+          "points_earned": 200
+        },
+        {
+          "event_name": "Cincinnati Open",
+          "event_type": "1000",
+          "event_date_start": "2026-08-10",
+          "event_date_end": "2026-08-23",
+          "result": "R32",
+          "points_earned": 50
+        },
+        {
+          "event_name": "U.S. Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-08-31",
+          "event_date_end": "2026-09-13",
+          "result": "R32",
+          "points_earned": 100
+        },
+        {
+          "event_name": "Shanghai Rolex Masters",
+          "event_type": "1000",
+          "event_date_start": "2026-10-05",
+          "event_date_end": "2026-10-18",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "Erste Bank Open",
+          "event_type": "500",
+          "event_date_start": "2026-10-26",
+          "event_date_end": "2026-11-01",
+          "result": "R32",
+          "points_earned": 25
+        },
+        {
+          "event_name": "Rolex Paris Masters",
+          "event_type": "1000",
+          "event_date_start": "2026-11-02",
+          "event_date_end": "2026-11-08",
+          "result": "R32",
+          "points_earned": 50
         }
       ]
     },
@@ -9981,191 +9981,6 @@
     },
     {
       "rank": 58,
-      "name": "Rinky Hijikata",
-      "country": "Australia",
-      "country_code": "AU",
-      "current_points": 909,
-      "points_distribution": [
-        {
-          "event_name": "Brisbane International",
-          "event_type": "250",
-          "event_date_start": "2026-01-05",
-          "event_date_end": "2026-01-11",
-          "result": "R16",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Adelaide International",
-          "event_type": "250",
-          "event_date_start": "2026-01-12",
-          "event_date_end": "2026-01-17",
-          "result": "R16",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Australian Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-01-19",
-          "event_date_end": "2026-02-01",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Delray Beach Open",
-          "event_type": "250",
-          "event_date_start": "2026-02-16",
-          "event_date_end": "2026-02-22",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "Abierto Mexicano Telcel",
-          "event_type": "500",
-          "event_date_start": "2026-02-23",
-          "event_date_end": "2026-02-28",
-          "result": "R32",
-          "points_earned": 25
-        },
-        {
-          "event_name": "BNP Paribas Open",
-          "event_type": "1000",
-          "event_date_start": "2026-03-02",
-          "event_date_end": "2026-03-15",
-          "result": "R16",
-          "points_earned": 100
-        },
-        {
-          "event_name": "US Men's Clay Court Championship",
-          "event_type": "250",
-          "event_date_start": "2026-03-30",
-          "event_date_end": "2026-04-05",
-          "result": "R16",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Hamburg Open",
-          "event_type": "500",
-          "event_date_start": "2026-05-18",
-          "event_date_end": "2026-05-23",
-          "result": "R32",
-          "points_earned": 25
-        },
-        {
-          "event_name": "French Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-05-25",
-          "event_date_end": "2026-06-07",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Boss Open",
-          "event_type": "250",
-          "event_date_start": "2026-06-08",
-          "event_date_end": "2026-06-14",
-          "result": "R16",
-          "points_earned": 25
-        },
-        {
-          "event_name": "HSBC Championships",
-          "event_type": "500",
-          "event_date_start": "2026-06-15",
-          "event_date_end": "2026-06-21",
-          "result": "QF",
-          "points_earned": 100
-        },
-        {
-          "event_name": "Wimbledon",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-06-29",
-          "event_date_end": "2026-07-12",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Mifel Tennis Open",
-          "event_type": "250",
-          "event_date_start": "2026-07-27",
-          "event_date_end": "2026-08-01",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "National Bank Open",
-          "event_type": "1000",
-          "event_date_start": "2026-08-03",
-          "event_date_end": "2026-08-14",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "Cincinnati Open",
-          "event_type": "1000",
-          "event_date_start": "2026-08-10",
-          "event_date_end": "2026-08-23",
-          "result": "R32",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Winston-Salem Open",
-          "event_type": "250",
-          "event_date_start": "2026-08-24",
-          "event_date_end": "2026-08-29",
-          "result": "R16",
-          "points_earned": 25
-        },
-        {
-          "event_name": "U.S. Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-08-31",
-          "event_date_end": "2026-09-13",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Hangzhou Open",
-          "event_type": "250",
-          "event_date_start": "2026-09-21",
-          "event_date_end": "2026-09-29",
-          "result": "R16",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Shanghai Rolex Masters",
-          "event_type": "1000",
-          "event_date_start": "2026-10-05",
-          "event_date_end": "2026-10-18",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "Almaty Open",
-          "event_type": "250",
-          "event_date_start": "2026-10-19",
-          "event_date_end": "2026-10-25",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "Swiss Indoors Basel",
-          "event_type": "500",
-          "event_date_start": "2026-10-26",
-          "event_date_end": "2026-11-01",
-          "result": "R32",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Rolex Paris Masters",
-          "event_type": "1000",
-          "event_date_start": "2026-11-02",
-          "event_date_end": "2026-11-08",
-          "result": "QF",
-          "points_earned": 200
-        }
-      ]
-    },
-    {
-      "rank": 59,
       "name": "Tomas Machac",
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -10342,7 +10157,7 @@
       ]
     },
     {
-      "rank": 60,
+      "rank": 59,
       "name": "Adrian Mannarino",
       "country": "France",
       "country_code": "FR",
@@ -10583,7 +10398,7 @@
       ]
     },
     {
-      "rank": 61,
+      "rank": 60,
       "name": "Adolfo Daniel Vallejo",
       "country": "PAR",
       "country_code": "PAR",
@@ -10728,7 +10543,7 @@
       ]
     },
     {
-      "rank": 62,
+      "rank": 61,
       "name": "Mattia Bellucci",
       "country": "Italy",
       "country_code": "IT",
@@ -10905,7 +10720,7 @@
       ]
     },
     {
-      "rank": 63,
+      "rank": 62,
       "name": "Fabian Marozsan",
       "country": "Hungary",
       "country_code": "HU",
@@ -11106,7 +10921,7 @@
       ]
     },
     {
-      "rank": 64,
+      "rank": 63,
       "name": "Miomir Kecmanovic",
       "country": "Serbia",
       "country_code": "RS",
@@ -11331,6 +11146,191 @@
       ]
     },
     {
+      "rank": 64,
+      "name": "Rinky Hijikata",
+      "country": "Australia",
+      "country_code": "AU",
+      "current_points": 848,
+      "points_distribution": [
+        {
+          "event_name": "Brisbane International",
+          "event_type": "250",
+          "event_date_start": "2026-01-05",
+          "event_date_end": "2026-01-11",
+          "result": "R16",
+          "points_earned": 25
+        },
+        {
+          "event_name": "Adelaide International",
+          "event_type": "250",
+          "event_date_start": "2026-01-12",
+          "event_date_end": "2026-01-17",
+          "result": "R16",
+          "points_earned": 25
+        },
+        {
+          "event_name": "Australian Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-01-19",
+          "event_date_end": "2026-02-01",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Delray Beach Open",
+          "event_type": "250",
+          "event_date_start": "2026-02-16",
+          "event_date_end": "2026-02-22",
+          "result": "R32",
+          "points_earned": 0
+        },
+        {
+          "event_name": "Abierto Mexicano Telcel",
+          "event_type": "500",
+          "event_date_start": "2026-02-23",
+          "event_date_end": "2026-02-28",
+          "result": "R32",
+          "points_earned": 25
+        },
+        {
+          "event_name": "BNP Paribas Open",
+          "event_type": "1000",
+          "event_date_start": "2026-03-02",
+          "event_date_end": "2026-03-15",
+          "result": "R16",
+          "points_earned": 100
+        },
+        {
+          "event_name": "US Men's Clay Court Championship",
+          "event_type": "250",
+          "event_date_start": "2026-03-30",
+          "event_date_end": "2026-04-05",
+          "result": "R16",
+          "points_earned": 25
+        },
+        {
+          "event_name": "Hamburg Open",
+          "event_type": "500",
+          "event_date_start": "2026-05-18",
+          "event_date_end": "2026-05-23",
+          "result": "R32",
+          "points_earned": 25
+        },
+        {
+          "event_name": "French Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-05-25",
+          "event_date_end": "2026-06-07",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Boss Open",
+          "event_type": "250",
+          "event_date_start": "2026-06-08",
+          "event_date_end": "2026-06-14",
+          "result": "R16",
+          "points_earned": 25
+        },
+        {
+          "event_name": "HSBC Championships",
+          "event_type": "500",
+          "event_date_start": "2026-06-15",
+          "event_date_end": "2026-06-21",
+          "result": "QF",
+          "points_earned": 100
+        },
+        {
+          "event_name": "Wimbledon",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-06-29",
+          "event_date_end": "2026-07-12",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Mifel Tennis Open",
+          "event_type": "250",
+          "event_date_start": "2026-07-27",
+          "event_date_end": "2026-08-01",
+          "result": "R32",
+          "points_earned": 0
+        },
+        {
+          "event_name": "National Bank Open",
+          "event_type": "1000",
+          "event_date_start": "2026-08-03",
+          "event_date_end": "2026-08-14",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "Cincinnati Open",
+          "event_type": "1000",
+          "event_date_start": "2026-08-10",
+          "event_date_end": "2026-08-23",
+          "result": "R32",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Winston-Salem Open",
+          "event_type": "250",
+          "event_date_start": "2026-08-24",
+          "event_date_end": "2026-08-29",
+          "result": "R16",
+          "points_earned": 25
+        },
+        {
+          "event_name": "U.S. Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-08-31",
+          "event_date_end": "2026-09-13",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Hangzhou Open",
+          "event_type": "250",
+          "event_date_start": "2026-09-21",
+          "event_date_end": "2026-09-29",
+          "result": "R16",
+          "points_earned": 25
+        },
+        {
+          "event_name": "Shanghai Rolex Masters",
+          "event_type": "1000",
+          "event_date_start": "2026-10-05",
+          "event_date_end": "2026-10-18",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "Almaty Open",
+          "event_type": "250",
+          "event_date_start": "2026-10-19",
+          "event_date_end": "2026-10-25",
+          "result": "R32",
+          "points_earned": 0
+        },
+        {
+          "event_name": "Swiss Indoors Basel",
+          "event_type": "500",
+          "event_date_start": "2026-10-26",
+          "event_date_end": "2026-11-01",
+          "result": "R32",
+          "points_earned": 25
+        },
+        {
+          "event_name": "Rolex Paris Masters",
+          "event_type": "1000",
+          "event_date_start": "2026-11-02",
+          "event_date_end": "2026-11-08",
+          "result": "QF",
+          "points_earned": 200
+        }
+      ]
+    },
+    {
       "rank": 65,
       "name": "Camilo Ugo Carabelli",
       "country": "Argentina",
@@ -11517,71 +11517,6 @@
     },
     {
       "rank": 66,
-      "name": "Facundo Diaz Acosta",
-      "country": "Argentina",
-      "country_code": "AR",
-      "current_points": 836,
-      "points_distribution": [
-        {
-          "event_name": "Argentina Open",
-          "event_type": "250",
-          "event_date_start": "2026-02-09",
-          "event_date_end": "2026-02-15",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "French Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-05-25",
-          "event_date_end": "2026-06-07",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Nordea Open",
-          "event_type": "250",
-          "event_date_start": "2026-07-13",
-          "event_date_end": "2026-07-19",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "Generali Open",
-          "event_type": "250",
-          "event_date_start": "2026-07-20",
-          "event_date_end": "2026-07-25",
-          "result": "R16",
-          "points_earned": 25
-        },
-        {
-          "event_name": "U.S. Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-08-31",
-          "event_date_end": "2026-09-13",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "Shanghai Rolex Masters",
-          "event_type": "1000",
-          "event_date_start": "2026-10-05",
-          "event_date_end": "2026-10-18",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "Almaty Open",
-          "event_type": "250",
-          "event_date_start": "2026-10-19",
-          "event_date_end": "2026-10-25",
-          "result": "R16",
-          "points_earned": 25
-        }
-      ]
-    },
-    {
-      "rank": 67,
       "name": "Yannick Hanfmann",
       "country": "Germany",
       "country_code": "DE",
@@ -11774,7 +11709,7 @@
       ]
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "Ethan Quinn",
       "country": "United States",
       "country_code": "US",
@@ -11903,7 +11838,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 68,
       "name": "Vit Kopriva",
       "country": "Czech Republic",
       "country_code": "CZ",
@@ -12076,6 +12011,71 @@
           "event_date_end": "2026-10-18",
           "result": "R64",
           "points_earned": 30
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "name": "Facundo Diaz Acosta",
+      "country": "Argentina",
+      "country_code": "AR",
+      "current_points": 828,
+      "points_distribution": [
+        {
+          "event_name": "Argentina Open",
+          "event_type": "250",
+          "event_date_start": "2026-02-09",
+          "event_date_end": "2026-02-15",
+          "result": "R32",
+          "points_earned": 0
+        },
+        {
+          "event_name": "French Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-05-25",
+          "event_date_end": "2026-06-07",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Nordea Open",
+          "event_type": "250",
+          "event_date_start": "2026-07-13",
+          "event_date_end": "2026-07-19",
+          "result": "R32",
+          "points_earned": 0
+        },
+        {
+          "event_name": "Generali Open",
+          "event_type": "250",
+          "event_date_start": "2026-07-20",
+          "event_date_end": "2026-07-25",
+          "result": "R16",
+          "points_earned": 25
+        },
+        {
+          "event_name": "U.S. Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-08-31",
+          "event_date_end": "2026-09-13",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "Shanghai Rolex Masters",
+          "event_type": "1000",
+          "event_date_start": "2026-10-05",
+          "event_date_end": "2026-10-18",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "Almaty Open",
+          "event_type": "250",
+          "event_date_start": "2026-10-19",
+          "event_date_end": "2026-10-25",
+          "result": "R16",
+          "points_earned": 25
         }
       ]
     },
@@ -13757,21 +13757,53 @@
     },
     {
       "rank": 82,
-      "name": "Toby Samuel",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "current_points": 722,
+      "name": "Nikoloz Basilashvili",
+      "country": "Georgia",
+      "country_code": "GE",
+      "current_points": 696,
       "points_distribution": [
         {
-          "event_name": "French Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-05-25",
-          "event_date_end": "2026-06-07",
-          "result": "R64",
-          "points_earned": 50
+          "event_name": "Open Occitanie",
+          "event_type": "250",
+          "event_date_start": "2026-02-02",
+          "event_date_end": "2026-02-08",
+          "result": "R32",
+          "points_earned": 0
         },
         {
-          "event_name": "HSBC Championships",
+          "event_name": "Miami Open",
+          "event_type": "1000",
+          "event_date_start": "2026-03-16",
+          "event_date_end": "2026-03-29",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "Tiriac Open",
+          "event_type": "250",
+          "event_date_start": "2026-03-30",
+          "event_date_end": "2026-04-05",
+          "result": "R32",
+          "points_earned": 0
+        },
+        {
+          "event_name": "Mutua Madrid Open",
+          "event_type": "1000",
+          "event_date_start": "2026-04-20",
+          "event_date_end": "2026-05-03",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "Internazionali BNL d'Italia",
+          "event_type": "1000",
+          "event_date_start": "2026-05-04",
+          "event_date_end": "2026-05-17",
+          "result": "R16",
+          "points_earned": 100
+        },
+        {
+          "event_name": "Terra Wortmann Open",
           "event_type": "500",
           "event_date_start": "2026-06-15",
           "event_date_end": "2026-06-21",
@@ -13779,44 +13811,52 @@
           "points_earned": 25
         },
         {
-          "event_name": "Lexus Eastbourne Open",
+          "event_name": "Nordea Open",
           "event_type": "250",
-          "event_date_start": "2026-06-22",
-          "event_date_end": "2026-06-28",
-          "result": "SF",
-          "points_earned": 100
+          "event_date_start": "2026-07-13",
+          "event_date_end": "2026-07-19",
+          "result": "R16",
+          "points_earned": 25
         },
         {
-          "event_name": "Wimbledon",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-06-29",
-          "event_date_end": "2026-07-12",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "U.S. Open",
-          "event_type": "Grand Slam",
-          "event_date_start": "2026-08-31",
-          "event_date_end": "2026-09-13",
-          "result": "R64",
-          "points_earned": 50
-        },
-        {
-          "event_name": "European Open",
+          "event_name": "Millennium Estoril Open",
           "event_type": "250",
-          "event_date_start": "2026-10-19",
-          "event_date_end": "2026-10-25",
+          "event_date_start": "2026-07-20",
+          "event_date_end": "2026-07-26",
           "result": "R32",
           "points_earned": 0
         },
         {
-          "event_name": "BNP Paribas Nordic Open",
+          "event_name": "Chengdu Open",
           "event_type": "250",
-          "event_date_start": "2026-11-09",
-          "event_date_end": "2026-11-14",
+          "event_date_start": "2026-09-21",
+          "event_date_end": "2026-09-29",
+          "result": "SF",
+          "points_earned": 100
+        },
+        {
+          "event_name": "Shanghai Rolex Masters",
+          "event_type": "1000",
+          "event_date_start": "2026-10-05",
+          "event_date_end": "2026-10-18",
+          "result": "R64",
+          "points_earned": 30
+        },
+        {
+          "event_name": "Almaty Open",
+          "event_type": "250",
+          "event_date_start": "2026-10-19",
+          "event_date_end": "2026-10-25",
+          "result": "F",
+          "points_earned": 165
+        },
+        {
+          "event_name": "Erste Bank Open",
+          "event_type": "500",
+          "event_date_start": "2026-10-26",
+          "event_date_end": "2026-11-01",
           "result": "R16",
-          "points_earned": 25
+          "points_earned": 50
         }
       ]
     },
@@ -13825,7 +13865,7 @@
       "name": "James Duckworth",
       "country": "Australia",
       "country_code": "AU",
-      "current_points": 707,
+      "current_points": 693,
       "points_distribution": [
         {
           "event_name": "Brisbane International",
@@ -13991,111 +14031,6 @@
     },
     {
       "rank": 84,
-      "name": "Nikoloz Basilashvili",
-      "country": "Georgia",
-      "country_code": "GE",
-      "current_points": 696,
-      "points_distribution": [
-        {
-          "event_name": "Open Occitanie",
-          "event_type": "250",
-          "event_date_start": "2026-02-02",
-          "event_date_end": "2026-02-08",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "Miami Open",
-          "event_type": "1000",
-          "event_date_start": "2026-03-16",
-          "event_date_end": "2026-03-29",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "Tiriac Open",
-          "event_type": "250",
-          "event_date_start": "2026-03-30",
-          "event_date_end": "2026-04-05",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "Mutua Madrid Open",
-          "event_type": "1000",
-          "event_date_start": "2026-04-20",
-          "event_date_end": "2026-05-03",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "Internazionali BNL d'Italia",
-          "event_type": "1000",
-          "event_date_start": "2026-05-04",
-          "event_date_end": "2026-05-17",
-          "result": "R16",
-          "points_earned": 100
-        },
-        {
-          "event_name": "Terra Wortmann Open",
-          "event_type": "500",
-          "event_date_start": "2026-06-15",
-          "event_date_end": "2026-06-21",
-          "result": "R32",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Nordea Open",
-          "event_type": "250",
-          "event_date_start": "2026-07-13",
-          "event_date_end": "2026-07-19",
-          "result": "R16",
-          "points_earned": 25
-        },
-        {
-          "event_name": "Millennium Estoril Open",
-          "event_type": "250",
-          "event_date_start": "2026-07-20",
-          "event_date_end": "2026-07-26",
-          "result": "R32",
-          "points_earned": 0
-        },
-        {
-          "event_name": "Chengdu Open",
-          "event_type": "250",
-          "event_date_start": "2026-09-21",
-          "event_date_end": "2026-09-29",
-          "result": "SF",
-          "points_earned": 100
-        },
-        {
-          "event_name": "Shanghai Rolex Masters",
-          "event_type": "1000",
-          "event_date_start": "2026-10-05",
-          "event_date_end": "2026-10-18",
-          "result": "R64",
-          "points_earned": 30
-        },
-        {
-          "event_name": "Almaty Open",
-          "event_type": "250",
-          "event_date_start": "2026-10-19",
-          "event_date_end": "2026-10-25",
-          "result": "F",
-          "points_earned": 165
-        },
-        {
-          "event_name": "Erste Bank Open",
-          "event_type": "500",
-          "event_date_start": "2026-10-26",
-          "event_date_end": "2026-11-01",
-          "result": "R16",
-          "points_earned": 50
-        }
-      ]
-    },
-    {
-      "rank": 85,
       "name": "Aleksandar Kovacevic",
       "country": "United States",
       "country_code": "US",
@@ -14312,7 +14247,7 @@
       ]
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "Chak Lam Coleman Wong",
       "country": "HKG",
       "country_code": "HKG",
@@ -14401,7 +14336,7 @@
       ]
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "Kyrian Jacquet",
       "country": "France",
       "country_code": "FR",
@@ -14498,7 +14433,7 @@
       ]
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "Thiago Seyboth Wild",
       "country": "Brazil",
       "country_code": "BR",
@@ -14515,7 +14450,7 @@
       ]
     },
     {
-      "rank": 89,
+      "rank": 88,
       "name": "Dino Prizmic",
       "country": "Croatia",
       "country_code": "HR",
@@ -14624,6 +14559,71 @@
           "event_date_end": "2026-10-25",
           "result": "R32",
           "points_earned": 0
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "name": "Toby Samuel",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "current_points": 679,
+      "points_distribution": [
+        {
+          "event_name": "French Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-05-25",
+          "event_date_end": "2026-06-07",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "HSBC Championships",
+          "event_type": "500",
+          "event_date_start": "2026-06-15",
+          "event_date_end": "2026-06-21",
+          "result": "R32",
+          "points_earned": 25
+        },
+        {
+          "event_name": "Lexus Eastbourne Open",
+          "event_type": "250",
+          "event_date_start": "2026-06-22",
+          "event_date_end": "2026-06-28",
+          "result": "SF",
+          "points_earned": 100
+        },
+        {
+          "event_name": "Wimbledon",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-06-29",
+          "event_date_end": "2026-07-12",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "U.S. Open",
+          "event_type": "Grand Slam",
+          "event_date_start": "2026-08-31",
+          "event_date_end": "2026-09-13",
+          "result": "R64",
+          "points_earned": 50
+        },
+        {
+          "event_name": "European Open",
+          "event_type": "250",
+          "event_date_start": "2026-10-19",
+          "event_date_end": "2026-10-25",
+          "result": "R32",
+          "points_earned": 0
+        },
+        {
+          "event_name": "BNP Paribas Nordic Open",
+          "event_type": "250",
+          "event_date_start": "2026-11-09",
+          "event_date_end": "2026-11-14",
+          "result": "R16",
+          "points_earned": 25
         }
       ]
     },
