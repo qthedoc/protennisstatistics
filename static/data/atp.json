@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:11:15.850Z",
+  "updated_at": "2026-12-13T06:11:59.417Z",
   "source": "rapidapi-tennis-api-atp-wta-itf",
   "players": [
     {
@@ -12374,6 +12374,16 @@
           "event_date_end": "2026-11-01",
           "result": "R32",
           "points_earned": 25
+        },
+        {
+          "event_name": "Next Gen ATP Finals",
+          "event_type": "1000",
+          "event_date_start": "2026-12-07",
+          "event_date_end": "2026-12-12",
+          "result": "SF",
+          "points_earned": 400,
+          "live": true,
+          "out": false
         }
       ]
     },
