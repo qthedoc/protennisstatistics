@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:08:39.062Z",
+  "updated_at": "2026-12-20T06:09:24.794Z",
   "source": "rapidapi-tennis-api-atp-wta-itf",
   "players": [
     {
@@ -3551,14 +3551,6 @@
       "current_points": 2145,
       "points_distribution": [
         {
-          "event_name": "Next Gen ATP Finals",
-          "event_type": "1000",
-          "event_date_start": "2025-12-15",
-          "event_date_end": "2025-12-21",
-          "result": "W",
-          "points_earned": 1000
-        },
-        {
           "event_name": "Brisbane International",
           "event_type": "250",
           "event_date_start": "2026-01-05",
@@ -4628,14 +4620,6 @@
       "country_code": "BE",
       "current_points": 1640,
       "points_distribution": [
-        {
-          "event_name": "Next Gen ATP Finals",
-          "event_type": "1000",
-          "event_date_start": "2025-12-15",
-          "event_date_end": "2025-12-21",
-          "result": "F",
-          "points_earned": 650
-        },
         {
           "event_name": "Australian Open",
           "event_type": "Grand Slam",
